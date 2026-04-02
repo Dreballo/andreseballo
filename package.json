@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "react": "^15.6.1",
-    "react-dom": "^15.6.1",
-    "express": "^4.15.3",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "express": "^4.22.0",
     "mdi": "^1.9.33",
     "body-parser": "^1.17.2",
     "path": "^0.12.7"
@@ -15,7 +15,7 @@
     "url": "git+https://github.com/Dreballo/professional-portfolio.git"
   },
   "devDependencies": {
-    "react-scripts": "1.0.10"
+    "react-scripts": "5.0.1"
   },
   "scripts": {
     "start": "react-scripts start",
